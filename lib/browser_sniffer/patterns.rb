@@ -350,7 +350,8 @@ class BrowserSniffer
         # Samsung
         /android.+;\s(sm-s[^;)\s]*)/i, # Samsung Galaxy S-series phones  
         /((s[cgp]h-\w+|gt-\w+|galaxy\snexus))/i,
-        /(sam[sung]*)[\s-]*(\w+-?[\w-]*)*/i,
+        /\b(samsung)/i,
+        /(?:^|[\s;(])(sam-[a-z0-9]+)/i,
         /sec-((sgh\w+))/i
       ], [:model, [:vendor, 'Samsung'], [:type, :handheld]], [
         /(sie)-(\w+)*/i # Siemens

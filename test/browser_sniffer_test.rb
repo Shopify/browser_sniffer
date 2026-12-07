@@ -1479,6 +1479,28 @@ class BrowserSnifferTest < Minitest::Test
       :os_version => "7.1.1",
       :device_name => 'SM-T560NU',
     },
+    :chrome_mac_with_sample_token => {
+      :user_agent => "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36 force-sample/1",
+      :form_factor => :desktop,
+      :handheld? => false,
+      :desktop? => true,
+      :ios? => false,
+      :android? => false,
+      :os => :mac,
+      :os_version => '10.15.7',
+      :browser => :chrome,
+      :major_browser_version => 120,
+      :device_vendor => nil,
+      :device_name => nil,
+    },
+    :samsung_legacy_sam_prefix => {
+      :user_agent => "SAM-R450/1.0 NetFront/3.5",
+      :form_factor => :handheld,
+      :handheld? => true,
+      :desktop? => false,
+      :device_vendor => 'Samsung',
+      :device_name => 'SAM-R450',
+    },
   }
 
   def test_nil_user_agent_is_preserved
