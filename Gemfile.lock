@@ -6,8 +6,9 @@ PATH
 GEM
   remote: https://rubygems.org/
   specs:
-    minitest (5.22.3)
-    rake (13.1.0)
+    benchmark (0.5.0)
+    minitest (5.26.1)
+    rake (13.4.2)
 
 PLATFORMS
   arm64-darwin-21
@@ -15,10 +16,11 @@ PLATFORMS
   x86_64-linux
 
 DEPENDENCIES
+  benchmark (>= 0.4)
   browser_sniffer!
   bundler
-  minitest
-  rake
+  minitest (= 5.26.1)
+  rake (>= 13.4)
 
 BUNDLED WITH
    2.3.7
