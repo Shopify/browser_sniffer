@@ -1501,6 +1501,30 @@ class BrowserSnifferTest < Minitest::Test
       :device_vendor => 'Samsung',
       :device_name => 'SAM-R450',
     },
+    :chrome_mac_with_hyphenated_sam_token => {
+      :user_agent => "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36 foo-sam-1",
+      :form_factor => :desktop,
+      :handheld? => false,
+      :desktop? => true,
+      :device_vendor => nil,
+      :device_name => nil,
+    },
+    :samsung_legacy_sam_prefix_mid_string => {
+      :user_agent => "NetFront/3.5 (SAM-E700/1.0)",
+      :form_factor => :handheld,
+      :handheld? => true,
+      :desktop? => false,
+      :device_vendor => 'Samsung',
+      :device_name => 'SAM-E700',
+    },
+    :samsung_browser_reduced_ua => {
+      :user_agent => "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) SamsungBrowser/23.0 Chrome/115.0.0.0 Mobile Safari/537.36",
+      :form_factor => :handheld,
+      :handheld? => true,
+      :desktop? => false,
+      :device_vendor => 'Samsung',
+      :device_name => 'Samsung',
+    },
   }
 
   def test_nil_user_agent_is_preserved
