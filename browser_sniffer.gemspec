@@ -19,7 +19,9 @@ Gem::Specification.new do |spec|
 
   spec.metadata['allowed_push_host'] = 'https://rubygems.org'
 
+  spec.add_development_dependency "benchmark", ">= 0.4"
   spec.add_development_dependency "bundler"
-  spec.add_development_dependency "minitest"
-  spec.add_development_dependency "rake"
+  # 5.26.1 is the only release supporting both Ruby 3.0 (dropped in 5.26.2) and Ruby 4.0 / JRuby 10.1 (added in 5.26.1)
+  spec.add_development_dependency "minitest", "= 5.26.1"
+  spec.add_development_dependency "rake", ">= 13.4"
 end
